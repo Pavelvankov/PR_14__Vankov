@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E078DDE4-A179-4C76-A371-A1CF58D5DB87}|PR_14_Vankov\\PR_14_Vankov.vcxproj|C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\PR_14_Vankov\\PR_14_Vankov.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E078DDE4-A179-4C76-A371-A1CF58D5DB87}|PR_14_Vankov\\PR_14_Vankov.vcxproj|solutionrelative:PR_14_Vankov\\PR_14_Vankov.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F21CAEC8-52C4-4814-940C-6FA6BE451F34}|WithoutSemaphores\\WithoutSemaphores.vcxproj|C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\WithoutSemaphores\\WithoutSemaphores.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F21CAEC8-52C4-4814-940C-6FA6BE451F34}|WithoutSemaphores\\WithoutSemaphores.vcxproj|solutionrelative:WithoutSemaphores\\WithoutSemaphores.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WithoutSemaphores.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\WithoutSemaphores\\WithoutSemaphores.cpp",
+              "RelativeDocumentMoniker": "WithoutSemaphores\\WithoutSemaphores.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\WithoutSemaphores\\WithoutSemaphores.cpp",
+              "RelativeToolTip": "WithoutSemaphores\\WithoutSemaphores.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-03T13:30:36.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PR_14_Vankov.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\PR_14_Vankov\\PR_14_Vankov.cpp",
+              "RelativeDocumentMoniker": "PR_14_Vankov\\PR_14_Vankov.cpp",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0440\u043E\u0442\u043E\u043A\u043E\u043B \u0416\u043E\u043F\u0430\u0430\\PR_14_Vankov\\PR_14_Vankov\\PR_14_Vankov.cpp",
+              "RelativeToolTip": "PR_14_Vankov\\PR_14_Vankov.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-03T08:24:53.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
